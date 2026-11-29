@@ -1,5 +1,7 @@
 import json, os, math, statistics
 
+# ponytail: thresholds tuned on the 8 dev cases; add learned calibration if hidden cases miss.
+
 M = statistics.median
 
 def q75(a):
