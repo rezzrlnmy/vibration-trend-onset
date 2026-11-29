@@ -2,6 +2,8 @@ import json, os, math, statistics
 
 # ponytail: thresholds tuned on the 8 dev cases; add learned calibration if hidden cases miss.
 # ponytail: stdlib-only median/log smoothing; swap in a fitted model only if more labelled cases exist.
+# ponytail: floor gate and quarter balance keep restart transients from faking a trend.
+# ponytail: onset uses crossing/slope, not sample midpoint; refine with labelled onsets if available.
 
 M = statistics.median
 
